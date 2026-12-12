@@ -5,7 +5,7 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:30",
     "room": "Saal 1",
     "format": "DF",
@@ -18,7 +18,7 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:30",
     "room": "Saal 1",
     "format": "DF",
@@ -31,7 +31,7 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:00",
     "room": "Saal 1",
     "format": "DF",
@@ -39,43 +39,17 @@
     "id": 3
   },
   {
-    "title": "Barrio Triste (OmU)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "3001",
-    "date": "2026-12-11",
-    "time": "17:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 4
-  },
-  {
-    "title": "Hola Frida! (OmU)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "3001",
-    "date": "2026-12-11",
-    "time": "14:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 5
-  },
-  {
     "title": "Kurzfilmprogramm",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 6
+    "id": 4
   },
   {
     "title": "Niñxs - Das Leben glitzert (OmU)",
@@ -83,12 +57,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 7
+    "id": 5
+  },
+  {
+    "title": "Romería - Das Tagebuch meiner Mutter (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "3001",
+    "date": "2026-12-12",
+    "time": "14:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
+    "id": 6
   },
   {
     "title": "Sneak Preview",
@@ -96,12 +83,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 8
+    "id": 7
   },
   {
     "title": "Sternbrücke FOREVER",
@@ -109,12 +96,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 9
+    "id": 8
   },
   {
     "title": "Sublime (OmU)",
@@ -122,8 +109,21 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
+    "id": 9
+  },
+  {
+    "title": "Wild Horse Nine (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "3001",
+    "date": "2026-12-12",
+    "time": "16:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
@@ -135,8 +135,8 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "3001",
-    "date": "2026-12-11",
-    "time": "16:00",
+    "date": "2026-12-12",
+    "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://3001-kino-hamburg.critic.de/kinoprogramm/",
@@ -148,7 +148,7 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:00",
     "room": "Saal 1",
     "format": "DF",
@@ -161,7 +161,7 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "15:00",
     "room": "Saal 1",
     "format": "DF",
@@ -169,17 +169,30 @@
     "id": 13
   },
   {
+    "title": "Barrio Triste (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Abaton",
+    "date": "2026-12-12",
+    "time": "22:45",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
+    "id": 14
+  },
+  {
     "title": "Call Me Queen (OmU)",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 14
+    "id": 15
   },
   {
     "title": "Chihiros Reise ins Zauberland",
@@ -187,12 +200,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 15
+    "id": 16
   },
   {
     "title": "Das Verschwinden des Josef Mengele",
@@ -200,21 +213,8 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 16
-  },
-  {
-    "title": "Der Festländer (OmU)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "17:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
@@ -226,12 +226,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "22:10",
+    "date": "2026-12-12",
+    "time": "17:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
     "id": 18
+  },
+  {
+    "title": "Der Festländer (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Abaton",
+    "date": "2026-12-12",
+    "time": "22:10",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
+    "id": 19
   },
   {
     "title": "Die letzte Vorstellung (OmU)",
@@ -239,12 +252,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 19
+    "id": 20
   },
   {
     "title": "Die Liebe zum Leben",
@@ -252,12 +265,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 20
+    "id": 21
   },
   {
     "title": "Die Odyssee",
@@ -265,21 +278,8 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 21
-  },
-  {
-    "title": "Die Olchis - Willkommen in Schmuddelfing",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "10:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
@@ -291,7 +291,7 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:35",
     "room": "Saal 1",
     "format": "DF",
@@ -304,7 +304,7 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "09:30",
     "room": "Saal 1",
     "format": "DF",
@@ -312,30 +312,17 @@
     "id": 24
   },
   {
-    "title": "Down and Out in Paris",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "16:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 25
-  },
-  {
     "title": "Down and Out in Paris (OmU)",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 26
+    "id": 25
   },
   {
     "title": "Dune: Part Three (OmU)",
@@ -343,8 +330,21 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:30",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
+    "id": 26
+  },
+  {
+    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Abaton",
+    "date": "2026-12-12",
+    "time": "10:50",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
@@ -356,77 +356,51 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "10:50",
+    "date": "2026-12-12",
+    "time": "14:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
     "id": 28
   },
   {
-    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor 3D",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "14:15",
+    "date": "2026-12-12",
+    "time": "13:20",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
     "id": 29
   },
   {
-    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor 3D",
+    "title": "Helene Weigel - Revolutionärin im Rampenlicht",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "13:20",
+    "date": "2026-12-12",
+    "time": "13:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
     "id": 30
   },
   {
-    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor 3D",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "14:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 31
-  },
-  {
     "title": "Helene Weigel - Revolutionärin im Rampenlicht",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "13:15",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 32
-  },
-  {
-    "title": "Helene Weigel - Revolutionärin im Rampenlicht",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:20",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 33
+    "id": 31
   },
   {
     "title": "Kevin - Allein zu Haus",
@@ -434,25 +408,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 34
-  },
-  {
-    "title": "Kevin - Allein zu Haus (OmU)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "10:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 35
+    "id": 32
   },
   {
     "title": "Lady Bird (OmU)",
@@ -460,12 +421,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "09:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 36
+    "id": 33
   },
   {
     "title": "Minotaurus (OmU)",
@@ -473,12 +434,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 37
+    "id": 34
   },
   {
     "title": "No Good Men (OmU)",
@@ -486,12 +447,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 38
+    "id": 35
   },
   {
     "title": "Papayas große Reise",
@@ -499,12 +460,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:50",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 39
+    "id": 36
   },
   {
     "title": "Parallele Leben (OmU)",
@@ -512,12 +473,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 40
+    "id": 37
   },
   {
     "title": "Sneak Preview (OmU)",
@@ -525,12 +486,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 41
+    "id": 38
   },
   {
     "title": "Sternbrücke FOREVER",
@@ -538,12 +499,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 42
+    "id": 39
   },
   {
     "title": "The Circle",
@@ -551,12 +512,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:10",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 43
+    "id": 40
   },
   {
     "title": "The Holdovers - Fröhliches Unbehagen (OmU)",
@@ -564,12 +525,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 44
+    "id": 41
   },
   {
     "title": "The Only Living Pickpocket In New York (OmU)",
@@ -577,12 +538,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:10",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 45
+    "id": 42
   },
   {
     "title": "The Outrun (OmU)",
@@ -590,25 +551,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 46
-  },
-  {
-    "title": "Tschick",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "09:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 47
+    "id": 43
   },
   {
     "title": "Vaterland",
@@ -616,12 +564,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:20",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 48
+    "id": 44
   },
   {
     "title": "Was ist schon normal? (OmU)",
@@ -629,12 +577,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 49
+    "id": 45
   },
   {
     "title": "Wonka",
@@ -642,25 +590,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Abaton",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 50
-  },
-  {
-    "title": "Woodwalkers 2",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Abaton",
-    "date": "2026-12-11",
-    "time": "15:10",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://abaton-hamburg.critic.de/kinoprogramm/",
-    "id": 51
+    "id": 46
   },
   {
     "title": "Der perfekte Urlaub",
@@ -668,12 +603,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Astor Film Lounge",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://astor-film-lounge-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 52
+    "id": 47
+  },
+  {
+    "title": "Der perfekte Urlaub",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Astor Film Lounge",
+    "date": "2026-12-12",
+    "time": "20:30",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://astor-film-lounge-hafencity-hamburg.critic.de/kinoprogramm/",
+    "id": 48
   },
   {
     "title": "Die Tribute von Panem - Sunrise on the Reaping",
@@ -681,12 +629,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Astor Film Lounge",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://astor-film-lounge-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 53
+    "id": 49
   },
   {
     "title": "Die Tribute von Panem - Sunrise on the Reaping (OmU)",
@@ -694,12 +642,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Astor Film Lounge",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://astor-film-lounge-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 54
+    "id": 50
   },
   {
     "title": "RBO 2026/27: Der Nussknacker (Royal Ballet)",
@@ -707,12 +655,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Astor Film Lounge",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://astor-film-lounge-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 55
+    "id": 51
   },
   {
     "title": "Tatsächlich ... Liebe",
@@ -720,12 +668,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Astor Film Lounge",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://astor-film-lounge-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 56
+    "id": 52
   },
   {
     "title": "Wild Horse Nine",
@@ -733,12 +681,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Astor Film Lounge",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://astor-film-lounge-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 57
+    "id": 53
   },
   {
     "title": "Eyes Wide Shut (OmU)",
@@ -746,12 +694,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "B-Movie",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "21:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://b-movie-hamburg.critic.de/kinoprogramm/",
-    "id": 58
+    "id": 54
   },
   {
     "title": "Misery (OmU)",
@@ -759,12 +707,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "B-Movie",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "18:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://b-movie-hamburg.critic.de/kinoprogramm/",
-    "id": 59
+    "id": 55
+  },
+  {
+    "title": "Schöne Seelen",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Elbe-Kino",
+    "date": "2026-12-12",
+    "time": "17:45",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://elbe-kino-hamburg.critic.de/kinoprogramm/",
+    "id": 56
   },
   {
     "title": "Wild Horse Nine (OmU)",
@@ -772,12 +733,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Elbe-Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://elbe-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 60
+    "id": 57
   },
   {
     "title": "Auf der Suche nach der Weihnachtswerkstatt",
@@ -785,12 +746,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Filmraum",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://filmraum-hamburg.critic.de/kinoprogramm/",
-    "id": 61
+    "id": 58
+  },
+  {
+    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Filmraum",
+    "date": "2026-12-12",
+    "time": "15:15",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://filmraum-hamburg.critic.de/kinoprogramm/",
+    "id": 59
   },
   {
     "title": "Geister",
@@ -798,7 +772,33 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Filmraum",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
+    "time": "20:15",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://filmraum-hamburg.critic.de/kinoprogramm/",
+    "id": 60
+  },
+  {
+    "title": "La Bola negra (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Filmraum",
+    "date": "2026-12-12",
+    "time": "20:15",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://filmraum-hamburg.critic.de/kinoprogramm/",
+    "id": 61
+  },
+  {
+    "title": "Nur geträumt (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Filmraum",
+    "date": "2026-12-12",
     "time": "20:15",
     "room": "Saal 1",
     "format": "DF",
@@ -806,56 +806,30 @@
     "id": 62
   },
   {
-    "title": "La Bola negra (OmU)",
+    "title": "Wildwood (OmU)",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Filmraum",
-    "date": "2026-12-11",
-    "time": "20:15",
+    "date": "2026-12-12",
+    "time": "13:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://filmraum-hamburg.critic.de/kinoprogramm/",
     "id": 63
   },
   {
-    "title": "Nur geträumt (OmU)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Filmraum",
-    "date": "2026-12-11",
-    "time": "20:15",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://filmraum-hamburg.critic.de/kinoprogramm/",
-    "id": 64
-  },
-  {
-    "title": "Wildwood (OmU)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Filmraum",
-    "date": "2026-12-11",
-    "time": "13:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://filmraum-hamburg.critic.de/kinoprogramm/",
-    "id": 65
-  },
-  {
     "title": "Behemoth! Stücke eines Lebens",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 66
+    "id": 64
   },
   {
     "title": "Behemoth! Stücke eines Lebens",
@@ -863,12 +837,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:40",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 67
+    "id": 65
   },
   {
     "title": "Behemoth! Stücke eines Lebens (OmU)",
@@ -876,12 +850,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 68
+    "id": 66
   },
   {
     "title": "Der Festländer (OF)",
@@ -889,12 +863,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 69
+    "id": 67
   },
   {
     "title": "La Bola negra",
@@ -902,12 +876,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:40",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 70
+    "id": 68
   },
   {
     "title": "La Bola negra (OmU)",
@@ -915,12 +889,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "16:20",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 71
+    "id": 69
   },
   {
     "title": "Lieblingsmenschen",
@@ -928,12 +902,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:40",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 72
+    "id": 70
+  },
+  {
+    "title": "Lieblingsmenschen",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Holi",
+    "date": "2026-12-12",
+    "time": "20:30",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://holi-hamburg.critic.de/kinoprogramm/",
+    "id": 71
   },
   {
     "title": "Wild Horse Nine (OmU)",
@@ -941,12 +928,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:10",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 73
+    "id": 72
   },
   {
     "title": "You Can See Everything (OmU)",
@@ -954,12 +941,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Holi",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "16:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://holi-hamburg.critic.de/kinoprogramm/",
-    "id": 74
+    "id": 73
   },
   {
     "title": "2 Aile Arasinda (OmU)",
@@ -967,38 +954,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 75
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
-    "time": "15:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 76
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
-    "time": "22:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 77
+    "id": 74
   },
   {
     "title": "Avengers: Doomsday (Dolby 2D)",
@@ -1006,38 +967,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:50",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 78
-  },
-  {
-    "title": "Avengers: Doomsday (Dolby 3D)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
-    "time": "16:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 79
-  },
-  {
-    "title": "Avengers: Doomsday (OF)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
-    "time": "23:10",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 80
+    "id": 75
   },
   {
     "title": "Avengers: Doomsday 3D",
@@ -1045,12 +980,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "00:01",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 81
+    "id": 76
   },
   {
     "title": "Avengers: Doomsday 3D (OF)",
@@ -1058,12 +993,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 82
+    "id": 77
   },
   {
     "title": "Avengers: Doomsday 3D (OF)",
@@ -1071,12 +1006,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "00:01",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 83
+    "id": 78
   },
   {
     "title": "Bibi Blocksberg - Die total verhexte Zeitreise",
@@ -1084,12 +1019,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 84
+    "id": 79
   },
   {
     "title": "Carlo Acutis - Der Millennial-Heilige",
@@ -1097,25 +1032,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:20",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 85
-  },
-  {
-    "title": "Die Tribute von Panem - Sunrise on the Reaping (Dolby 2D)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
-    "time": "16:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 86
+    "id": 80
   },
   {
     "title": "Dune: Part Three",
@@ -1123,12 +1045,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 87
+    "id": 81
   },
   {
     "title": "Dune: Part Three (Dolby 2D)",
@@ -1136,12 +1058,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 88
+    "id": 82
   },
   {
     "title": "Dune: Part Three (Dolby 2D)",
@@ -1149,25 +1071,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
-    "time": "19:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 89
-  },
-  {
-    "title": "Dune: Part Three (Dolby 2D)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 90
+    "id": 83
   },
   {
     "title": "Dune: Part Three (OF)",
@@ -1175,25 +1084,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
-    "time": "17:45",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 91
-  },
-  {
-    "title": "Dune: Part Three (OF)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:50",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 92
+    "id": 84
+  },
+  {
+    "title": "Ebenezer: Eine Weihnachtsgeschichte",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Kinopolis Hafencity",
+    "date": "2026-12-12",
+    "time": "20:10",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
+    "id": 85
   },
   {
     "title": "Ebenezer: Eine Weihnachtsgeschichte (OF)",
@@ -1201,12 +1110,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
+    "time": "16:15",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
+    "id": 86
+  },
+  {
+    "title": "Ebenezer: Eine Weihnachtsgeschichte (OF)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Kinopolis Hafencity",
+    "date": "2026-12-12",
     "time": "20:10",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 93
+    "id": 87
   },
   {
     "title": "I Play Rocky (OmU)",
@@ -1214,12 +1136,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:20",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 94
+    "id": 88
   },
   {
     "title": "Interstellar",
@@ -1227,12 +1149,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 95
+    "id": 89
   },
   {
     "title": "Interstellar (OF)",
@@ -1240,12 +1162,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 96
+    "id": 90
   },
   {
     "title": "Meine Frau, unsere Schwiegertochter und ich",
@@ -1253,12 +1175,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 97
+    "id": 91
   },
   {
     "title": "RBO Live 2026/27: Carmen (Royal Opera) (OmU)",
@@ -1266,12 +1188,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 98
+    "id": 92
   },
   {
     "title": "Resident Evil",
@@ -1279,12 +1201,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
+    "time": "21:45",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
+    "id": 93
+  },
+  {
+    "title": "Resident Evil",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Kinopolis Hafencity",
+    "date": "2026-12-12",
     "time": "22:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 99
+    "id": 94
   },
   {
     "title": "Shaun das Schaf - Spuk im Kürbisfeld",
@@ -1292,12 +1227,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:50",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 100
+    "id": 95
   },
   {
     "title": "Shaun das Schaf - Spuk im Kürbisfeld",
@@ -1305,12 +1240,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "15:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 101
+    "id": 96
   },
   {
     "title": "Sneak Preview",
@@ -1318,12 +1253,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:40",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 102
+    "id": 97
   },
   {
     "title": "Sneak Preview (OF)",
@@ -1331,12 +1266,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:40",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 103
+    "id": 98
+  },
+  {
+    "title": "Wie verhext 3D",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Kinopolis Hafencity",
+    "date": "2026-12-12",
+    "time": "17:10",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
+    "id": 99
   },
   {
     "title": "You Can See Everything (OmU)",
@@ -1344,12 +1292,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Kinopolis Hafencity",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://kinopolis-hafencity-hamburg.critic.de/kinoprogramm/",
-    "id": 104
+    "id": 100
   },
   {
     "title": "2001 - Odyssee im Weltraum (Restaurierte Fassung)",
@@ -1357,12 +1305,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Koralle",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 105
+    "id": 101
   },
   {
     "title": "Adams Acht",
@@ -1370,38 +1318,38 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Koralle",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "15:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 106
+    "id": 102
   },
   {
-    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+    "title": "Die Heilung - Eine Geschichte vom Weitermachen",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Koralle",
-    "date": "2026-12-11",
-    "time": "17:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 107
-  },
-  {
-    "title": "Heimsuchung - Eine Jahrhundertgeschichte",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Koralle",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 108
+    "id": 103
+  },
+  {
+    "title": "Ein Bus voller Leben",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Koralle",
+    "date": "2026-12-12",
+    "time": "18:15",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
+    "id": 104
   },
   {
     "title": "Silver Linings (OmU)",
@@ -1409,12 +1357,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Koralle",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 109
+    "id": 105
   },
   {
     "title": "Weil es dich gibt",
@@ -1422,12 +1370,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Koralle",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 110
+    "id": 106
   },
   {
     "title": "Wild Horse Nine (OmU)",
@@ -1435,25 +1383,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Koralle",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 111
-  },
-  {
-    "title": "You Can See Everything (OmU)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Koralle",
-    "date": "2026-12-11",
-    "time": "16:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://koralle-hamburg.critic.de/kinoprogramm/",
-    "id": 112
+    "id": 107
   },
   {
     "title": "Experimentelle Kurzfilme",
@@ -1461,12 +1396,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Lichtmess",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://lichtmess-hamburg.critic.de/kinoprogramm/",
-    "id": 113
+    "id": 108
   },
   {
     "title": "Wie ich den Krieg gewann",
@@ -1474,25 +1409,51 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Metropolis",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "18:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://metropolis-kino-im-planet-harburg-hamburg.critic.de/kinoprogramm/",
-    "id": 114
+    "id": 109
   },
   {
-    "title": "Szenario",
+    "title": "A New Dawn (OmU)",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Nestkino",
-    "date": "2026-12-11",
-    "time": "20:15",
+    "date": "2026-12-12",
+    "time": "18:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://schanzenkino-73-hamburg.critic.de/kinoprogramm/",
-    "id": 115
+    "id": 110
+  },
+  {
+    "title": "Drei Kameradinnen",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Nestkino",
+    "date": "2026-12-12",
+    "time": "18:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://schanzenkino-73-hamburg.critic.de/kinoprogramm/",
+    "id": 111
+  },
+  {
+    "title": "The Holdovers - Fröhliches Unbehagen (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Nestkino",
+    "date": "2026-12-12",
+    "time": "18:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://schanzenkino-73-hamburg.critic.de/kinoprogramm/",
+    "id": 112
   },
   {
     "title": "Frau Winkler verlässt das Haus",
@@ -1500,12 +1461,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Passage",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://passage-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 116
+    "id": 113
   },
   {
     "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor 3D",
@@ -1513,12 +1474,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Passage",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://passage-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 117
+    "id": 114
   },
   {
     "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor 3D",
@@ -1526,25 +1487,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Passage",
-    "date": "2026-12-11",
-    "time": "15:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://passage-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 118
-  },
-  {
-    "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor 3D",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Passage",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "18:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://passage-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 119
+    "id": 115
   },
   {
     "title": "Paris Opera: Schwanensee",
@@ -1552,12 +1500,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Passage",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://passage-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 120
+    "id": 116
   },
   {
     "title": "Sneak Preview (OF)",
@@ -1565,12 +1513,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Passage",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://passage-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 121
+    "id": 117
   },
   {
     "title": "Avengers: Doomsday (OF)",
@@ -1578,25 +1526,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "16:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 122
-  },
-  {
-    "title": "Avengers: Doomsday (OF)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Savoy",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 123
+    "id": 118
   },
   {
     "title": "Die Tribute von Panem - Sunrise on the Reaping (OF)",
@@ -1604,12 +1539,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 124
+    "id": 119
+  },
+  {
+    "title": "Die Tribute von Panem - Sunrise on the Reaping (OF)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Savoy",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
+    "id": 120
   },
   {
     "title": "Dune: Part Three (OF)",
@@ -1617,25 +1565,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 125
-  },
-  {
-    "title": "Dune: Part Three (OF)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Savoy",
-    "date": "2026-12-11",
-    "time": "16:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 126
+    "id": 121
   },
   {
     "title": "Ebenezer: Eine Weihnachtsgeschichte (OF)",
@@ -1643,12 +1578,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 127
+    "id": 122
   },
   {
     "title": "Ebenezer: Eine Weihnachtsgeschichte (OF)",
@@ -1656,12 +1591,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 128
+    "id": 123
   },
   {
     "title": "Ist das Leben nicht schön? (OF)",
@@ -1669,12 +1604,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 129
+    "id": 124
   },
   {
     "title": "Lieblingsmenschen",
@@ -1682,12 +1617,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 130
+    "id": 125
   },
   {
     "title": "Little Women (OF)",
@@ -1695,25 +1630,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 131
-  },
-  {
-    "title": "Sneak Preview (OF)",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Savoy",
-    "date": "2026-12-11",
-    "time": "22:15",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 132
+    "id": 126
   },
   {
     "title": "You Can See Everything (OF)",
@@ -1721,12 +1643,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Savoy",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
+    "time": "10:45",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
+    "id": 127
+  },
+  {
+    "title": "You Can See Everything (OF)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Savoy",
+    "date": "2026-12-12",
     "time": "16:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://savoy-1-hamburg.critic.de/kinoprogramm/",
-    "id": 133
+    "id": 128
   },
   {
     "title": "Bloody Tennis (OmU)",
@@ -1734,12 +1669,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "15:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 134
+    "id": 129
   },
   {
     "title": "Bloody Tennis (OmU)",
@@ -1747,12 +1682,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "21:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 135
+    "id": 130
   },
   {
     "title": "Bloody Tennis (OmU)",
@@ -1760,12 +1695,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 136
+    "id": 131
   },
   {
     "title": "Dune: Part Three (OmU)",
@@ -1773,12 +1708,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "16:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 137
+    "id": 132
   },
   {
     "title": "Pride (OF)",
@@ -1786,12 +1721,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 138
+    "id": 133
+  },
+  {
+    "title": "Primetime (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Studio Kino",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
+    "id": 134
   },
   {
     "title": "Sinn und Sinnlichkeit (OmU)",
@@ -1799,12 +1747,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 139
+    "id": 135
   },
   {
     "title": "Sneak Preview (OmU)",
@@ -1812,12 +1760,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 140
+    "id": 136
   },
   {
     "title": "Wild Horse Nine (OmU)",
@@ -1825,12 +1773,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "15:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 141
+    "id": 137
+  },
+  {
+    "title": "Wild Horse Nine (OmU)",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Studio Kino",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
+    "id": 138
   },
   {
     "title": "Zwischen den Welten",
@@ -1838,12 +1799,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Studio Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://studio-kino-hamburg.critic.de/kinoprogramm/",
-    "id": 142
+    "id": 139
   },
   {
     "title": "Alte Liebe",
@@ -1851,12 +1812,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "19:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 143
+    "id": 140
   },
   {
     "title": "Asterix und das Königreich Nubien",
@@ -1864,12 +1825,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:45",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 144
+    "id": 141
   },
   {
     "title": "Block 10",
@@ -1877,12 +1838,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 145
+    "id": 142
   },
   {
     "title": "Broken English (OmU)",
@@ -1890,25 +1851,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 146
-  },
-  {
-    "title": "Das geheime Stockwerk",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Zeise Kino",
-    "date": "2026-12-11",
-    "time": "10:00",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 147
+    "id": 143
   },
   {
     "title": "Der Herr der Ringe - die Rückkehr des Königs (Extended Version) (OmU)",
@@ -1916,12 +1864,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "18:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 148
+    "id": 144
   },
   {
     "title": "Die Muppets Weihnachtsgeschichte (OmU)",
@@ -1929,12 +1877,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 149
+    "id": 145
   },
   {
     "title": "Die Verurteilten (OmU)",
@@ -1942,12 +1890,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 150
+    "id": 146
   },
   {
     "title": "Dovzhenko. Der erste Blick (Ukrainische Sprachfassung)",
@@ -1955,12 +1903,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "12:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 151
+    "id": 147
   },
   {
     "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
@@ -1968,12 +1916,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "13:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 152
+    "id": 148
   },
   {
     "title": "FROM INSIDE OUT - Die Architektur von Peter Zumthor 3D",
@@ -1981,12 +1929,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 153
+    "id": 149
   },
   {
     "title": "Geister",
@@ -1994,12 +1942,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 154
+    "id": 150
+  },
+  {
+    "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+    "genre": "Programm",
+    "director": "Unbekannt",
+    "duration": "",
+    "cinema": "Zeise Kino",
+    "date": "2026-12-12",
+    "time": "10:00",
+    "room": "Saal 1",
+    "format": "DF",
+    "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
+    "id": 151
   },
   {
     "title": "Kevin -  Allein in New York",
@@ -2007,12 +1968,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 155
+    "id": 152
   },
   {
     "title": "Kevin - Allein zu Haus",
@@ -2020,25 +1981,25 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "10:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 156
+    "id": 153
   },
   {
-    "title": "La Bola negra (OmU)",
+    "title": "La Bola negra",
     "genre": "Programm",
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
-    "time": "12:00",
+    "date": "2026-12-12",
+    "time": "14:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 157
+    "id": 154
   },
   {
     "title": "La Bola negra (OmU)",
@@ -2046,12 +2007,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 158
+    "id": 155
   },
   {
     "title": "Liebe braucht keine Ferien",
@@ -2059,12 +2020,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 159
+    "id": 156
   },
   {
     "title": "NAZA (OmU)",
@@ -2072,12 +2033,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "18:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 160
+    "id": 157
   },
   {
     "title": "No Good Men",
@@ -2085,12 +2046,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "17:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 161
+    "id": 158
   },
   {
     "title": "No Good Men",
@@ -2098,12 +2059,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 162
+    "id": 159
   },
   {
     "title": "No Good Men (OmU)",
@@ -2111,12 +2072,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "16:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 163
+    "id": 160
   },
   {
     "title": "Nur geträumt (OmU)",
@@ -2124,12 +2085,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "20:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 164
+    "id": 161
   },
   {
     "title": "Schöne Seelen",
@@ -2137,12 +2098,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:15",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 165
+    "id": 162
   },
   {
     "title": "Shaun das Schaf - Spuk im Kürbisfeld",
@@ -2150,12 +2111,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 166
+    "id": 163
   },
   {
     "title": "Sneak Preview",
@@ -2163,12 +2124,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "22:30",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 167
+    "id": 164
   },
   {
     "title": "Vaterland",
@@ -2176,12 +2137,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "14:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 168
+    "id": 165
   },
   {
     "title": "Vaterland",
@@ -2189,25 +2150,12 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "18:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 169
-  },
-  {
-    "title": "Wholetrain",
-    "genre": "Programm",
-    "director": "Unbekannt",
-    "duration": "",
-    "cinema": "Zeise Kino",
-    "date": "2026-12-11",
-    "time": "22:30",
-    "room": "Saal 1",
-    "format": "DF",
-    "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 170
+    "id": 166
   },
   {
     "title": "Wie beim ersten Mal",
@@ -2215,11 +2163,11 @@
     "director": "Unbekannt",
     "duration": "",
     "cinema": "Zeise Kino",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "11:00",
     "room": "Saal 1",
     "format": "DF",
     "link": "https://zeise-kinos-hamburg.critic.de/kinoprogramm/",
-    "id": 171
+    "id": 167
   }
 ]
